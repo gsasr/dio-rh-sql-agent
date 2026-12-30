@@ -1,0 +1,21 @@
+pergunta,indicador,inicio,fim,unidade
+Quantos funcionários no fechamento de 2025?,headcount,2025-01,2025-12,Todas
+Informe o quadro de Engenharia em 2024,headcount,2024-01,2024-12,Engenharia
+Quantas pessoas ativas no fechamento de dezembro de 2025?,headcount,2025-12,2025-12,Todas
+Qual era o tamanho da equipe na Montagem em abril de 2024?,headcount,2024-04,2024-04,Montagem
+Quanto foi o custo de pessoal da Logística em 2025?,payroll,2025-01,2025-12,Logística
+Qual foi o valor da folha de pagamento em 2024?,payroll,2024-01,2024-12,Todas
+Mostre a despesa com pessoal em Serviços em março de 2025,payroll,2025-03,2025-03,Serviços
+Qual o gasto com a folha do Corporativo em 2025?,payroll,2025-01,2025-12,Corporativo
+Quanto custaram as saídas voluntárias na Montagem em 2024?,turnoverCost,2024-01,2024-12,Montagem
+Qual o custo estimado das saídas voluntárias em 2025?,turnoverCost,2025-01,2025-12,Todas
+Impacto financeiro das saídas voluntárias em Engenharia em junho de 2025,turnoverCost,2025-06,2025-06,Engenharia
+Quero saber a taxa de desligamentos voluntários de Logística em 2024,voluntary,2024-01,2024-12,Logística
+Qual foi a rotatividade voluntária de Serviços em 2025?,voluntary,2025-01,2025-12,Serviços
+Turnover voluntário da empresa em janeiro de 2024,voluntary,2024-01,2024-01,Todas
+Qual o índice de rotatividade involuntária na Montagem em 2025?,involuntary,2025-01,2025-12,Montagem
+Taxa de saídas involuntárias em dezembro de 2024 no Corporativo,involuntary,2024-12,2024-12,Corporativo
+Quantos pedidos de demissão tivemos em Engenharia em 2024?,departures,2024-01,2024-12,Engenharia
+Número total de saídas voluntárias em 2025,departures,2025-01,2025-12,Todas
+Quantas horas extraordinárias houve na logística em julho de 2025?,overtime,2025-07,2025-07,Logística
+Qual o volume de horas extras acumulado em 2024?,overtime,2024-01,2024-12,Todas
